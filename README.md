@@ -1,16 +1,15 @@
-## Hi there 👋
-
-<!--
-**vuminhquan18022008-bit/vuminhquan18022008-bit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img src="profile/cards/header-light.svg" width="100%" alt="MINH QUAN, Information Technology student passionate about software development and web design, Ha Noi, Vietnam"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="About: building clean and practical web applications, Web Dev; exploring algorithms and software engineering fundamentals, Coding; designing user-friendly interfaces and layouts, UI/UX; started my IT journey at PTIT, 2026"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Stack: C, C++, HTML5, CSS3, Git, GitHub, VS Code, Dev-C++, Figma, FigJam, Markdown, PowerShell, Git Bash"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats (sample data)"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages used (sample data)"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Contribution graph and streaks (sample data)"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img src="profile/cards/projects-light.svg" width="100%" alt="Projects"></picture>
+<a href="https://github.com/vuminhquan18022008-bit/vuminhquan18022008-bit"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-0-dark.svg"><img src="profile/cards/project-0-light.svg" width="49%" alt="vuminhquan18022008-bit: My personal GitHub profile README with animated SVG cards"></picture></a>
+<a href="https://github.com/vuminhquan18022008-bit"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img src="profile/cards/project-1-light.svg" width="49%" alt="html-css-practice: Collection of semantic HTML5 and CSS3 layouts and web design exercises"></picture></a>
+<a href="https://github.com/vuminhquan18022008-bit"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img src="profile/cards/project-2-light.svg" width="49%" alt="c-programming-labs: Programming exercises and foundational algorithms written in C and C++"></picture></a>
+<a href="https://github.com/vuminhquan18022008-bit"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img src="profile/cards/project-3-light.svg" width="49%" alt="ui-ux-wireframes: UI/UX prototypes and layout experiments made in Figma"></picture></a>
+<a href="https://github.com/vuminhquan18022008-bit"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-0-dark.svg"><img src="profile/cards/link-0-light.svg" width="23%" alt="GitHub"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img src="profile/cards/footer-light.svg" width="100%" alt="git push origin main: Everything up-to-date"></picture>
+</p>

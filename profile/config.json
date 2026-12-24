@@ -1,0 +1,13 @@
+{
+ "username":"vuminhquan18022008-bit","name":"MINH QUAN",
+ "role":"Information Technology student passionate about software development and web design",
+ "location":"Ha Noi, Vietnam","photo":"profile/photo.jpg",
+ "about":[["building clean and practical web applications","Web Dev"],["exploring algorithms and software engineering fundamentals","Coding"],["designing user-friendly interfaces and layouts","UI/UX"],["started my IT journey at PTIT","2026"]],
+ "stack":["C","C++","HTML5","CSS3","Git","GitHub","VS Code","Dev-C++","Figma","FigJam","Markdown","PowerShell","Git Bash"],
+ "projects":[
+  {"name":"vuminhquan18022008-bit","url":"https://github.com/vuminhquan18022008-bit/vuminhquan18022008-bit","description":"My personal GitHub profile README with animated SVG cards","language":"JavaScript","tags":["github-profile","svg","automation"]},
+  {"name":"html-css-practice","url":"https://github.com/vuminhquan18022008-bit","description":"Collection of semantic HTML5 and CSS3 layouts and web design exercises","language":"HTML","tags":["html5","css3","frontend"]},
+  {"name":"c-programming-labs","url":"https://github.com/vuminhquan18022008-bit","description":"Programming exercises and foundational algorithms written in C and C++","language":"C","tags":["c","algorithms","coursework"]},
+  {"name":"ui-ux-wireframes","url":"https://github.com/vuminhquan18022008-bit","description":"UI/UX prototypes and layout experiments made in Figma","language":"Design","tags":["figma","ui-ux","wireframe"]}],
+ "links":[{"label":"GitHub","url":"https://github.com/vuminhquan18022008-bit"}]
+}
